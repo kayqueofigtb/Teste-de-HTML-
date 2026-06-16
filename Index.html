@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Pegadinha</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+        }
+
+        #surpresa {
+            display: none;
+            font-size: 100px;
+            margin-top: 30px;
+        }
+
+        #texto {
+            display: none;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        button {
+            font-size: 30px;
+            padding: 15px 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="mostrar()">clica em mim :D</button>
+<div id="surpresa">🖕</div>
+<div id="texto">vtmnc >:(</div>
+<div id="credito">by kayqueofiinsta</div>
+    <script>
+        function mostrar() {
+            document.getElementById("surpresa").style.display = "block";
+            document.getElementById("texto").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
